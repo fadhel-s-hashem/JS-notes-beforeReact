@@ -67,13 +67,22 @@ React relies heavily on non-mutating array methods to transform data into UI com
 Transforms each item in an array and returns a new array. Used in React to render lists of UI elements.
 
 ```javascript
-const products = [
-  { id: 1, title: 'Phone', price: 500 },
-  { id: 2, title: 'Laptop', price: 1000 }
-];
+// standere way
 
-const productTitles = products.map((product) => product.title);
-// productTitles -> ['Phone', 'Laptop']
+// const prices = [5, 10, 15]
+// const newPrice = prices.map((price)=> {
+//     return price + 2
+// })
+
+//  console.log(prices);
+//  console.log(newPrice);
+//===============================================
+const prices = [5, 10, 15]
+// if arrow function is one line only dont need {} or return
+const newPrice = prices.map((price)=> price + 2)
+
+ console.log(prices);
+ console.log(newPrice);
 ```
 
 #### `filter()` 
