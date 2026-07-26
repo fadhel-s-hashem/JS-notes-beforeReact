@@ -232,32 +232,3 @@ function App() {
   );
 }
 ```
-
----
-
-### @. Asynchronous JavaScript & Promises 
-
-When fetching API data in React, operations occur asynchronously using Promises (`pending`, `fulfilled`, or `rejected`).
-
-#### Promises `.then()` / `.catch()`
-
-```javascript
-fetch('[https://api.example.com/data](https://api.example.com/data)')
-  .then((response) => response.json())
-  .then((data) => console.log(data))
-  .catch((error) => console.error(error));
-```
-
-#### `async` / `await`
-
-```javascript
-async function fetchData() {
-  try {
-    const response = await fetch('[https://api.example.com/data](https://api.example.com/data)');
-    const data = await response.json();
-    console.log(data);
-  } catch (error) {
-    console.error(error);
-  }
-}
-```
