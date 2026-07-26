@@ -174,13 +174,10 @@ console.log(user.email); --> example@gmail.com
 Safely accesses nested object properties without throwing an error if the parent object is `null` or `undefined` (ideal for fetching asynchronous data).
 
 ```javascript
-const user = null;
+const signINUser = null
 
-// Without optional chaining -> Crashes with TypeError
-// console.log(user.firstName);
-
-// With optional chaining -> Safely evaluates to undefined
-console.log(user?.firstName);
+const username = signINUser?.name || 'Guest'
+console.log(`Welcome ${username}`); -->  Welcome Guest
 ```
 
 #### Nullish Coalescing Operator (`??`) 
