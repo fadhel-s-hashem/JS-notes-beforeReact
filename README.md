@@ -1,6 +1,6 @@
 # JS-notes-beforeReact
 
-### 1. Destructuring (Objects & Arrays) [00:00:31]
+### 1. Destructuring (Objects & Arrays) 
 
 Destructuring allows you to unpack values from objects or elements from arrays directly into distinct variables.
 
@@ -36,7 +36,7 @@ const [primaryColor, secondaryColor] = colors;
 
 ---
 
-### 2. Spread Operator (`...`) [00:01:41]
+### 2. Spread Operator (`...`) 
 
 The spread operator allows you to expand/copy all elements of an array or properties of an object into a new container without modifying (mutating) the original.
 
@@ -65,11 +65,11 @@ const updatedUser = { ...user, role: 'admin' };
 
 ---
 
-### 3. Key Array Methods (`map`, `filter`, `find`, `includes`) [00:02:54]
+### 3. Key Array Methods (`map`, `filter`, `find`, `includes`) 
 
 React relies heavily on non-mutating array methods to transform data into UI components.
 
-#### `map()` [00:03:01]
+#### `map()` 
 Transforms each item in an array and returns a new array. Used in React to render lists of UI elements.
 
 ```javascript
@@ -82,7 +82,7 @@ const productTitles = products.map((product) => product.title);
 // productTitles -> ['Phone', 'Laptop']
 ```
 
-#### `filter()` [00:03:21]
+#### `filter()` 
 Returns a new array containing only the items that pass a specific condition.
 
 ```javascript
@@ -90,14 +90,14 @@ Returns a new array containing only the items that pass a specific condition.
 const cheapProducts = products.filter((product) => product.price < 600);
 ```
 
-#### `find()` [00:03:26]
+#### `find()` 
 Retrieves the **first single item** that matches a condition.
 
 ```javascript
 const singleProduct = products.find((product) => product.id === 1);
 ```
 
-#### `includes()` [00:03:28]
+#### `includes()` 
 Checks if an array contains a specific primitive value, returning `true` or `false`.
 
 ```javascript
@@ -107,7 +107,7 @@ const isElectronicsSelected = categories.includes('electronics'); // true
 
 ---
 
-### 4. Ternary Operator (`? :`) [00:03:36]
+### 4. Ternary Operator (`? :`) 
 
 A concise, single-line conditional syntax used extensively for inline conditional rendering in React.
 
@@ -123,7 +123,7 @@ const statusText = inStock ? 'Available' : 'Sold Out';
 
 ---
 
-### 5. Logical AND Operator (`&&`) [00:04:10]
+### 5. Logical AND Operator (`&&`) 
 
 Short-circuit evaluation: if the expression on the left is `true`, the expression on the right is executed/rendered. If `false`, nothing is rendered.
 
@@ -136,7 +136,7 @@ const isOnSale = true;
 
 ---
 
-### 6. Optional Chaining (`?.`) & Nullish Coalescing (`??`) [00:04:27]
+### 6. Optional Chaining (`?.`) & Nullish Coalescing (`??`) 
 
 #### Optional Chaining (`?.`) [00:04:30]
 Safely accesses nested object properties without throwing an error if the parent object is `null` or `undefined` (ideal for fetching asynchronous data).
@@ -151,7 +151,7 @@ const user = null;
 console.log(user?.firstName);
 ```
 
-#### Nullish Coalescing Operator (`??`) [00:04:53]
+#### Nullish Coalescing Operator (`??`) 
 Provides a fallback value **only** when the left side is `null` or `undefined` (unlike `||` which also triggers on `0` or `""`).
 
 ```javascript
@@ -164,7 +164,7 @@ const total = count ?? 10; // 0 (does not trigger fallback because 0 is not null
 
 ---
 
-### 7. ES6 Modules (`import` / `export`) [00:05:18]
+### 7. ES6 Modules (`import` / `export`) 
 
 React applications break code into reusable modular component files.
 
@@ -195,7 +195,7 @@ function App() {
 
 ---
 
-### 8. Asynchronous JavaScript & Promises [00:05:54]
+### 8. Asynchronous JavaScript & Promises 
 
 When fetching API data in React, operations occur asynchronously using Promises (`pending`, `fulfilled`, or `rejected`).
 
