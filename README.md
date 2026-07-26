@@ -1,73 +1,6 @@
 # JS-notes-beforeReact
 
-### 1. Destructuring (Objects & Arrays) 
-
-Destructuring allows you to unpack values from objects or elements from arrays directly into distinct variables.
-
-#### Object Destructuring
-Variable names must match the property names of the object.
-
-```javascript
-const user = { firstName: 'John', lastName: 'Doe', age: 30 };
-
-// Standard way
-// const firstName = user.firstName;
-// const lastName = user.lastName;
-
-// Destructuring way
-const { firstName, lastName } = user;
-}
-=========================
-const themeColor = {
-    dark: 'blue',
-    light: 'yellow', 
-    cute: 'pink,'
-}
-let chosenTheme ='dark'
-console.log(themeColor[chosenTheme])--> blye
-```
-
-#### Array Destructuring
-Uses square brackets `[]` to unpack elements by order/position.
-
-```javascript
-const colors = ['red', 'green'];
-const [primaryColor, secondaryColor] = colors;
-
-```
-
----
-
-### 2. Spread Operator (`...`) 
-
-The spread operator allows you to expand/copy all elements of an array or properties of an object into a new container without modifying (mutating) the original.
-
-#### Immutable Array Copying
-
-```javascript
-const numbers = [1, 2];
-
-// Push mutates the original array (Avoid in React state!)
-// numbers.push(3);
-
-// Spread creates a new array without modifying the original
-const newNumbers = [...numbers, 3];
-// numbers -> [1, 2]
-// newNumbers -> [1, 2, 3]
-```
-
-#### Immutable Object Copying
-
-```javascript
-const user = { name: 'Alice', role: 'user' };
-
-// Create updated object
-const updatedUser = { ...user, role: 'admin' };
-```
-
----
-
-### 3. Key Array Methods (`map`, `filter`, `find`, `includes`) 
+### @. Key Array Methods (`map`, `filter`, `find`, `includes`) 
 
 React relies heavily on non-mutating array methods to transform data into UI components.
 
@@ -118,7 +51,75 @@ const isElectronicsSelected = categories.includes('electronics'); // true
 
 ---
 
-### 4. Ternary Operator (`? :`) 
+### @. Destructuring (Objects & Arrays) 
+
+Destructuring allows you to unpack values from objects or elements from arrays directly into distinct variables.
+
+#### Object Destructuring
+Variable names must match the property names of the object.
+
+```javascript
+const user = { firstName: 'John', lastName: 'Doe', age: 30 };
+
+// Standard way
+// const firstName = user.firstName;
+// const lastName = user.lastName;
+
+// Destructuring way
+const { firstName, lastName } = user;
+}
+console.log(irstName) --> John
+=========================
+const themeColor = {
+    dark: 'blue',
+    light: 'yellow', 
+    cute: 'pink,'
+}
+let chosenTheme ='dark'
+console.log(themeColor[chosenTheme])--> blue
+```
+
+#### Array Destructuring
+Uses square brackets `[]` to unpack elements by order/position.
+
+```javascript
+const favoriteFoods = ['burger', 'pizza', 'shawarma']
+const [firstChoice, secondChoice] = favoriteFoods 
+console.log(firstChoice, secondChoice); --> burger pizza
+
+```
+
+---
+
+### @. Spread Operator (`...`) 
+
+The spread operator allows you to expand/copy all elements of an array or properties of an object into a new container without modifying (mutating) the original.
+
+#### Immutable Array Copying
+
+```javascript
+const numbers = [1, 2];
+
+// Push mutates the original array (Avoid in React state!)
+// numbers.push(3);
+
+// Spread creates a new array without modifying the original
+const newNumbers = [...numbers, 3];
+// numbers -> [1, 2]
+// newNumbers -> [1, 2, 3]
+```
+
+#### Immutable Object Copying
+
+```javascript
+const user = { name: 'Alice', role: 'user' };
+
+// Create updated object
+const updatedUser = { ...user, role: 'admin' };
+```
+---
+
+### @. Ternary Operator (`? :`) 
 
 A concise, single-line conditional syntax used extensively for inline conditional rendering in React.
 
@@ -137,7 +138,7 @@ ifStatusText = 'availbel'
 
 ---
 
-### 5. Logical AND Operator (`&&`) 
+### @. Logical AND Operator (`&&`) 
 
 Short-circuit evaluation: if the expression on the left is `true`, the expression on the right is executed/rendered. If `false`, nothing is rendered.
 
@@ -150,7 +151,7 @@ const isOnSale = true;
 
 ---
 
-### 6. using varibels as property (key) names
+### @. using varibels as property (key) names
 ````javascript
 const userSettings = {
     [settingName]: 'dark'
@@ -168,7 +169,7 @@ console.log(user.email); --> example@gmail.com
 
 ---
 
-### 7. Optional Chaining (`?.`) & Nullish Coalescing (`??`) 
+### @. Optional Chaining (`?.`) & Nullish Coalescing (`??`) 
 
 #### Optional Chaining (`?.`) [00:04:30]
 Safely accesses nested object properties without throwing an error if the parent object is `null` or `undefined` (ideal for fetching asynchronous data).
@@ -193,7 +194,7 @@ const total = count ?? 10; // 0 (does not trigger fallback because 0 is not null
 
 ---
 
-### 8. ES6 Modules (`import` / `export`) 
+### @. ES6 Modules (`import` / `export`) 
 
 React applications break code into reusable modular component files.
 
@@ -224,7 +225,7 @@ function App() {
 
 ---
 
-### 8. Asynchronous JavaScript & Promises 
+### @. Asynchronous JavaScript & Promises 
 
 When fetching API data in React, operations occur asynchronously using Promises (`pending`, `fulfilled`, or `rejected`).
 
