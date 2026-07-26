@@ -17,6 +17,14 @@ const user = { firstName: 'John', lastName: 'Doe', age: 30 };
 // Destructuring way
 const { firstName, lastName } = user;
 }
+=========================
+const themeColor = {
+    dark: 'blue',
+    light: 'yellow', 
+    cute: 'pink,'
+}
+let chosenTheme ='dark'
+console.log(themeColor[chosenTheme])--> blye
 ```
 
 #### Array Destructuring
