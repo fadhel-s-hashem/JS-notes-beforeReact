@@ -89,6 +89,16 @@ console.log(firstChoice, secondChoice); --> burger pizza
 
 ```
 
+### @. Default parameters
+
+````javascript
+const greetUser = (name = 'Guest') => {
+    console.log(`welcome ${name}`)
+}
+greetUser()
+--> welcome Guest
+````
+
 ---
 
 ### @. Spread Operator (`...`) 
