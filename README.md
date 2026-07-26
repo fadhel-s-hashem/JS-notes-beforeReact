@@ -120,8 +120,11 @@ A concise, single-line conditional syntax used extensively for inline conditiona
 const inStock = true;
 const statusText = inStock ? 'Available' : 'Sold Out';
 
-// In React JSX:
-// {inStock ? <button>Buy Now</button> : <p>Out of Stock</p>}
+// standerd way
+const ifStatusText = ""; 
+if (inStock){
+ifStatusText = 'availbel'
+} else {ifStatusText = 'Sold Out'}
 ```
 
 ---
