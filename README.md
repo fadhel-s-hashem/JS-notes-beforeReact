@@ -16,10 +16,6 @@ const user = { firstName: 'John', lastName: 'Doe', age: 30 };
 
 // Destructuring way
 const { firstName, lastName } = user;
-
-// React Props example:
-function ProductCard({ title, price, isActive }) {
-  return <h1>{title}</h1>;
 }
 ```
 
@@ -30,8 +26,6 @@ Uses square brackets `[]` to unpack elements by order/position.
 const colors = ['red', 'green'];
 const [primaryColor, secondaryColor] = colors;
 
-// In React (useState Hook):
-// const [count, setCount] = useState(0);
 ```
 
 ---
