@@ -139,7 +139,25 @@ const isOnSale = true;
 
 ---
 
-### 6. Optional Chaining (`?.`) & Nullish Coalescing (`??`) 
+### 6. using varibels as property (key) names
+````javascript
+const userSettings = {
+    [settingName]: 'dark'
+}
+
+console.log(userSettings) --> { theme: 'dark' }
+=============================
+let fieldName = 'email'
+const user = {
+    username: 'coolga123',
+    [fieldName]: 'example@gmail.com'
+}
+console.log(user.email); --> example@gmail.com
+````
+
+---
+
+### 7. Optional Chaining (`?.`) & Nullish Coalescing (`??`) 
 
 #### Optional Chaining (`?.`) [00:04:30]
 Safely accesses nested object properties without throwing an error if the parent object is `null` or `undefined` (ideal for fetching asynchronous data).
@@ -167,7 +185,7 @@ const total = count ?? 10; // 0 (does not trigger fallback because 0 is not null
 
 ---
 
-### 7. ES6 Modules (`import` / `export`) 
+### 8. ES6 Modules (`import` / `export`) 
 
 React applications break code into reusable modular component files.
 
